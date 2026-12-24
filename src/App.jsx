@@ -17,6 +17,12 @@ const BENCHMARKS = [
   },
 ];
 
+const FIGURES = [
+  { src: "/fig_confusion_matrix.png", title: "مصفوفة الالتباس (Confusion Matrix)" },
+  { src: "/fig_f1_fpr.png", title: "مقارنة F1 و FPR" },
+  { src: "/fig_risk_dist.png", title: "توزيع درجات المخاطر" },
+];
+
 export default function App() {
   const [selectedRun, setSelectedRun] = useState("20261222_002253");
 
@@ -25,7 +31,7 @@ export default function App() {
       dir="rtl"
       style={{
         fontFamily: "system-ui, -apple-system, sans-serif",
-        maxWidth: "900px",
+        maxWidth: "960px",
         margin: "2rem auto",
         padding: "0 1rem",
       }}
@@ -57,7 +63,9 @@ export default function App() {
           }}
         >
           <strong>رقم التجربة (Run ID)</strong>
-          <div style={{ marginTop: "0.4rem" }}>{selectedRun}</div>
+          <div dir="ltr" style={{ marginTop: "0.4rem", textAlign: "right" }}>
+            {selectedRun}
+          </div>
         </div>
         <div
           style={{
@@ -90,6 +98,7 @@ export default function App() {
           border: "1px solid #ddd",
           borderRadius: "8px",
           overflowX: "auto",
+          marginBottom: "1.5rem",
         }}
       >
         <table
@@ -118,7 +127,7 @@ export default function App() {
         </table>
       </section>
 
-      <div style={{ marginTop: "1rem" }}>
+      <div style={{ marginBottom: "2rem" }}>
         <button
           onClick={() => setSelectedRun("20261222_002253 (Verified)")}
           style={{ padding: "0.5rem 1rem", cursor: "pointer" }}
@@ -126,6 +135,40 @@ export default function App() {
           تأكيد عرض التجربة
         </button>
       </div>
+
+      <section>
+        <h2 style={{ fontSize: "1.2rem", marginBottom: "1rem" }}>
+          الرسوم البيانية للنتائج
+        </h2>
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
+            gap: "1rem",
+          }}
+        >
+          {FIGURES.map((fig) => (
+            <figure
+              key={fig.src}
+              style={{
+                border: "1px solid #ddd",
+                borderRadius: "8px",
+                padding: "0.75rem",
+                margin: 0,
+              }}
+            >
+              <img
+                src={fig.src}
+                alt={fig.title}
+                style={{ width: "100%", height: "auto", display: "block" }}
+              />
+              <figcaption style={{ marginTop: "0.5rem", fontSize: "0.9rem" }}>
+                {fig.title}
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
     </main>
   );
 }

@@ -36,6 +36,12 @@ npm run dev
       "model": "Zero Trust DLP (zt-dlp-prototype)",
       "recall": 0.8333,
       "f1": 0.9091,
+
+
+
+
+      ## Live Demo
+- **Dashboard URL:** https://zt-dlp-dashboard.vercel.app
       "latency_ms": 7.436,
       "note": "Contextual risk-based DLP evaluation"
     }

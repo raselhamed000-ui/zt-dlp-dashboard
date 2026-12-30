@@ -6,6 +6,10 @@ Interactive evaluation dashboard built with **React + Vite** for the Master's th
 - Compares static **RBAC Baseline** against **Zero Trust DLP** evaluated on the **CERT** insider threat dataset.
 - Uses a burgundy-and-white presentation layout with expandable result cards (`Show Result` / `Hide Result`).
 - Reference run logged in project history: `20261222_002253`.
+-   ## Live Demo
+- **Dashboard URL:** https://zt-dlp-dashboard.vercel.app
+      "latency_ms": 7.436,
+      "note": "Contextual risk-based DLP evaluation"
 
 ## Public Charts (`public/`)
 - `fig_confusion_matrix.png` — Classification breakdown (TP, TN, FP, FN)
@@ -40,10 +44,6 @@ npm run dev
 
 
 
-      ## Live Demo
-- **Dashboard URL:** https://zt-dlp-dashboard.vercel.app
-      "latency_ms": 7.436,
-      "note": "Contextual risk-based DLP evaluation"
     }
   ]
 }

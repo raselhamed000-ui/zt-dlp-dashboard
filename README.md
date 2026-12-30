@@ -1,16 +1,18 @@
-# React + Vite
+# Zero Trust DLP Dashboard (`zt-dlp-dashboard`)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Interactive evaluation dashboard built with **React + Vite** for the Master's thesis prototype (`zt-dlp-prototype`): *A Zero Trust-Based Data Loss Prevention (DLP) Framework for Mitigating Insider Threats in Cloud Environments*.
 
-Currently, two official plugins are available:
+## Overview
+- Compares static **RBAC Baseline** against **Zero Trust DLP** evaluated on the **CERT** insider threat dataset.
+- Uses a burgundy-and-white presentation layout with expandable result cards (`Show Result` / `Hide Result`).
+- Reference run logged in project history: `20261222_002253`.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Public Charts (`public/`)
+- `fig_confusion_matrix.png` — Classification breakdown (TP, TN, FP, FN)
+- `fig_f1_fpr.png` — F1-Score and False Positive Rate (FPR) comparison
+- `fig_risk_dist.png` — Risk score distribution across sessions
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Run Locally
+```bash
+npm install
+npm run dev

@@ -16,3 +16,25 @@ Interactive evaluation dashboard built with **React + Vite** for the Master's th
 ```bash
 npm install
 npm run dev
+
+{
+  "run_id": "20261222_002253",
+  "dataset": "CERT Insider Threat",
+  "source_prototype": "zt-dlp-prototype",
+  "models": [
+    {
+      "model": "RBAC Baseline",
+      "recall": 0.5,
+      "f1": 0.6667,
+      "latency_ms": 0.968,
+      "note": "Static role-based baseline"
+    },
+    {
+      "model": "Zero Trust DLP (zt-dlp-prototype)",
+      "recall": 0.8333,
+      "f1": 0.9091,
+      "latency_ms": 7.436,
+      "note": "Contextual risk-based DLP evaluation"
+    }
+  ]
+}

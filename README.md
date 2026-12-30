@@ -16,7 +16,10 @@ Interactive evaluation dashboard built with **React + Vite** for the Master's th
 ```bash
 npm install
 npm run dev
+```
 
+## Reference Benchmark Data
+```json
 {
   "run_id": "20261222_002253",
   "dataset": "CERT Insider Threat",
@@ -38,3 +41,4 @@ npm run dev
     }
   ]
 }
+```
